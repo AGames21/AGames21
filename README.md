@@ -12,7 +12,7 @@
 
 ## 🔧 What I'm into
 
-| | |
+| Area | What I do |
 |---|---|
 | 🖥️ **PC hardware** | Custom builds, overclocking, 1440p high-FPS gaming rigs |
 | 🏠 **Homelab** | Docker, Proxmox, Plex, Pi-hole, self-hosted everything |
@@ -36,9 +36,6 @@
 ## 📊 GitHub stats
 
 <div align="center">
-
-![AGames21's GitHub stats](https://github-readme-stats.vercel.app/api?username=AGames21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AGames21&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
 
 ![Streak stats](https://streak-stats.demolab.com/?user=AGames21&theme=tokyonight&hide_border=true&background=0d1117)
 
