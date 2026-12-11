@@ -1,54 +1,39 @@
-<div align="center">
+<h1 align="center">AGames21</h1>
 
-# hey, I'm AGames21 👋
-
-**Building and breaking tech.** PCs, homelabs, 3D printing, FPV drones, and whatever else I can take apart.
-
-![Profile views](https://komarev.com/ghpvc/?username=AGames21&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS)
-
-</div>
+<p align="center">
+  Hardware, homelab, and embedded tinkerer.<br>
+  I build, tune, and self-host things, then document what I learn.
+</p>
 
 ---
 
-## 🔧 What I'm into
+### About
 
-| Area | What I do |
+I work on the hardware side of tech: custom PC builds, self-hosted infrastructure, 3D printing, and FPV drones. I write code mostly to support those projects, from automation scripts to firmware and game tooling.
+
+### Focus areas
+
+| Area | Details |
 |---|---|
-| 🖥️ **PC hardware** | Custom builds, overclocking, 1440p high-FPS gaming rigs |
-| 🏠 **Homelab** | Docker, Proxmox, Plex, Pi-hole, self-hosted everything |
-| 🖨️ **3D printing** | PETG, PLA, TPU, Klipper tuning, functional prints |
-| 🚁 **FPV drones** | Building, tuning, and flying quad builds |
-| 💡 **Embedded** | ESP32, WLED, soldering, smart home with Home Assistant |
-| 🎮 **Game dev** | Physics sandbox ideas, mods, and tools |
+| **PC hardware** | Custom builds, tuning, and high-refresh gaming systems |
+| **Homelab** | Docker, Proxmox, Plex, Pi-hole, network services |
+| **3D printing** | Klipper tuning, PETG/PLA/TPU, functional parts |
+| **FPV drones** | Quad builds, tuning, and flight gear |
+| **Embedded** | ESP32, WLED, Home Assistant, soldering |
+| **Game development** | Physics sandbox concepts, mods, and tooling |
 
-## 🧰 Tech stack
+### Technologies
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white)
-![Arduino](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Fusion 360](https://img.shields.io/badge/Fusion_360-FF6C37?style=for-the-badge&logo=autodesk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Fusion 360](https://img.shields.io/badge/Fusion_360-FF6C37?style=flat-square&logo=autodesk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 📊 GitHub stats
+### Contact
 
-<div align="center">
-
-![Streak stats](https://streak-stats.demolab.com/?user=AGames21&theme=tokyonight&hide_border=true&background=0d1117)
-
-</div>
-
-## 📫 Say hi
-
-Open an issue or start a discussion on any of my repos. Always down to talk builds, mods, and projects.
-
----
-
-<div align="center">
-
-*Currently building something. Check back soon.* ⚡
-
-</div>
+Open an issue or start a discussion on any of my repositories.
